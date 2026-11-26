@@ -1,0 +1,30 @@
+#!name=Claude & Anthropic
+#!desc=Claude / Anthropic 域名与 IP 段
+#
+# RULE-SET,https://raw.githubusercontent.com/var-users/loon-rules/main/rules/Claude.lsr,PROXY
+# DOMAIN-SUFFIX 已覆盖全部子域名。
+
+# ---- Claude / Anthropic 主域名 ----
+DOMAIN-SUFFIX,claude.ai
+DOMAIN-SUFFIX,anthropic.com
+DOMAIN-SUFFIX,claude.com
+DOMAIN-SUFFIX,claudeusercontent.com
+DOMAIN-SUFFIX,claude.app
+DOMAIN-SUFFIX,claudemcpcontent.com
+DOMAIN-SUFFIX,clau.de
+
+# ---- 登录 / 客服（Intercom） ----
+DOMAIN-SUFFIX,api-iam.intercom.io
+DOMAIN-SUFFIX,nexus-websocket-a.intercom.io
+
+# ---- 监控 / 支付 / 风控 ----
+DOMAIN-SUFFIX,us5.datadoghq.com
+DOMAIN-SUFFIX,r.stripe.com
+DOMAIN-SUFFIX,us.sentry.io
+DOMAIN-SUFFIX,siftscience.com
+
+# ---- 推送 ----
+DOMAIN-SUFFIX,fcmtoken.googleapis.com
+
+# ---- IP 段 ----
+IP-CIDR,34.8.0.0/16,no-resolve
